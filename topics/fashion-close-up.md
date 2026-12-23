@@ -1,4 +1,4 @@
-# fashion-close-up (1)
+# fashion-close-up (4)
 
 ### 时尚特写 · 夜晚街头
 
@@ -19,3 +19,69 @@ Vertical 9:16 fashion close-up. Keep the reference person's face and hairstyle e
 ```
 
 **负面提示词**: `face change, hairstyle change, plastic skin, extra fingers, watermark`
+
+---
+
+### 时尚特写 · 电梯镜面
+
+![时尚特写 · 电梯镜面](../assets/covers/fashion-elevator-mirror.svg)
+
+`Muse Video` · `9:16` · 8s · 需参考图 · 原创 · 状态: draft
+
+**中文提示词**
+
+```text
+9:16竖屏，严格保持参考图人物面孔、发型和服装不变。高级写字楼电梯内，镜面墙反射出多个角度的她，她靠墙站立缓慢抬眼看向镜头，电梯灯光冷白，楼层数字跳动。镜头缓慢推进，金属质感与人物形成对比。编辑级时尚摄影质感。
+```
+
+**English**
+
+```text
+Vertical 9:16; keep the reference face, hairstyle and outfit exactly unchanged. Inside a premium office elevator, mirrored walls multiply her reflection as she leans back and slowly raises her eyes to camera; floor numbers tick upward. Slow push-in, cold white light, metal against skin. Editorial fashion look.
+```
+
+**负面提示词**: `face distortion, extra fingers, plastic skin, watermark, subtitles`
+
+---
+
+### 时尚特写 · 海边风
+
+![时尚特写 · 海边风](../assets/covers/fashion-beach-wind.svg)
+
+`Muse Video` · `9:16` · 8s · 需参考图 · 原创 · 状态: draft
+
+**中文提示词**
+
+```text
+9:16竖屏，严格保持参考图人物面孔不变。黄昏海边，风吹乱她的长发和裙摆，她抬手把头发别到耳后，眯眼看向镜头微笑，海浪在背景翻涌，金色逆光勾出轮廓。镜头手持轻微晃动，慢动作感。真实胶片质感，皮肤纹理真实。
+```
+
+**English**
+
+```text
+Vertical 9:16; keep the reference face unchanged. At a beach at golden hour, wind whips her hair and dress; she tucks hair behind her ear, squints and smiles at camera, waves rolling behind, warm backlight rimming her silhouette. Gentle handheld sway, slight slow motion, real film grain and skin texture.
+```
+
+**负面提示词**: `face distortion, extra fingers, plastic skin, watermark, subtitles`
+
+---
+
+### 时尚特写 · 办公室落地窗
+
+![时尚特写 · 办公室落地窗](../assets/covers/fashion-office-window.svg)
+
+`Muse Video` · `9:16` · 8s · 需参考图 · 原创 · 状态: draft
+
+**中文提示词**
+
+```text
+9:16竖屏，严格保持参考图人物面孔和服装不变。高层办公室落地窗前，她端着咖啡侧身看向窗外城市，阳光在百叶窗上切出条纹光影落在她脸上，她缓慢转头看向镜头。背景城市虚化。冷静高级的编辑摄影质感，真实皮肤纹理。
+```
+
+**English**
+
+```text
+Vertical 9:16; keep the reference face and outfit unchanged. By a high-rise office window she holds coffee, gazing at the city; sunlight through blinds stripes her face before she slowly turns to camera. Blurred skyline behind. Calm, premium editorial photography look.
+```
+
+**负面提示词**: `face distortion, extra fingers, plastic skin, watermark, subtitles`

@@ -1,4 +1,4 @@
-# boyfriend-pov (1)
+# boyfriend-pov (4)
 
 ### 男友视角 · 咖啡馆靠窗
 
@@ -19,3 +19,69 @@ Vertical 9:16, first-person boyfriend POV. A young woman sits by a cafe window i
 ```
 
 **负面提示词**: `face distortion, extra fingers, plastic skin, watermark, text overlay`
+
+---
+
+### 男友视角 · 夜市投喂
+
+![男友视角 · 夜市投喂](../assets/covers/boyfriend-pov-night-market.svg)
+
+`Muse Video` · `9:16` · 10s · 原创 · 状态: draft
+
+**中文提示词**
+
+```text
+9:16竖屏，第一人称男友视角。夜市摊位前，女生举着一串烤串凑到镜头前，笑着说『张嘴，这个超好吃』，把烤串递向镜头；背景是热闹的夜市灯光和蒸汽，人群自然流动。镜头轻微手持晃动，她咬了一口被烫到，笑着扇风。真实手机夜拍质感，暖色灯光，皮肤纹理真实。
+```
+
+**English**
+
+```text
+Vertical 9:16, first-person boyfriend POV at a night market stall. She holds a skewer up to the lens, smiling: 'Open up, this is so good,' and offers it to the camera. Steam, warm stall lights and a flowing crowd behind her. Slight handheld shake; she takes a bite, finds it hot, laughs and fans her mouth. Real phone night-shot look, warm light, real skin texture.
+```
+
+**负面提示词**: `face distortion, extra fingers, plastic skin, watermark, subtitles`
+
+---
+
+### 男友视角 · 雨天共伞
+
+![男友视角 · 雨天共伞](../assets/covers/boyfriend-pov-rainy-umbrella.svg)
+
+`Muse Video` · `9:16` · 10s · 原创 · 状态: draft
+
+**中文提示词**
+
+```text
+9:16竖屏，第一人称男友视角。雨天街道，两人共撑一把透明伞，女生靠得很近，肩膀被雨打湿一小块，她抬头看镜头小声说『你那边淋到了没』，伸手把伞往镜头这边推。伞面雨滴清晰，背景街道湿润反光，车灯虚化。真实手机拍摄，环境音有雨声和脚步溅水声。
+```
+
+**English**
+
+```text
+Vertical 9:16, first-person boyfriend POV on a rainy street, sharing a clear umbrella. She leans close, one shoulder damp, looks up and whispers 'Are you getting wet over there?' and pushes the umbrella toward the camera. Raindrops on the canopy, wet reflective pavement, blurred headlights. Real phone footage, rain and splashing footsteps in the audio.
+```
+
+**负面提示词**: `face distortion, extra fingers, plastic skin, watermark, subtitles`
+
+---
+
+### 男友视角 · 厨房试菜
+
+![男友视角 · 厨房试菜](../assets/covers/boyfriend-pov-home-cooking.svg)
+
+`Muse Video` · `9:16` · 10s · 原创 · 状态: draft
+
+**中文提示词**
+
+```text
+9:16竖屏，第一人称男友视角。家庭厨房，女生系着围裙端着小碗凑近镜头，吹了吹勺子里的汤递过来：『尝尝咸淡，我第一次做。』她紧张地盯着镜头等评价，听到好吃后眼睛一亮。灶台有蒸汽，窗外傍晚暖光。真实居家手机视频质感，自然光。
+```
+
+**English**
+
+```text
+Vertical 9:16, first-person boyfriend POV in a home kitchen. Wearing an apron, she brings a small bowl close, blows on a spoonful of soup and offers it: 'Taste it, is it salty enough? First time making this.' She watches the camera nervously, then lights up at the verdict. Steam from the stove, warm evening window light. Authentic home phone video.
+```
+
+**负面提示词**: `face distortion, extra fingers, plastic skin, watermark, subtitles`
