@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Awesome Muse Video Prompts</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;padding:20px;background:#111;color:#eee}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+input,select{padding:10px;border-radius:8px;border:1px solid #444;background:#1c1c1c;color:#eee}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:#1c1c1c;border:1px solid #333;border-radius:12px;padding:12px}
+.card img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:#333}
+pre{white-space:pre-wrap;font-size:13px;color:#ccc;max-height:160px;overflow:auto}
+button{padding:8px 14px;border:0;border-radius:8px;background:#c86b98;color:#fff;cursor:pointer}
+.meta{color:#999;font-size:13px}
+</style></head><body>
+<h1>✨ Awesome Muse Video Prompts</h1>
+<div class="bar"><input id="q" placeholder="搜索标题/标签…" oninput="f()">
+<select id="c" onchange="f()"><option value="">全部分类</option><option value="boyfriend-pov">boyfriend-pov</option><option value="fashion-close-up">fashion-close-up</option><option value="selfie-vlog">selfie-vlog</option></select></div>
+<div class="grid"><article class="card" data-cat="boyfriend-pov" data-text="男友视角 · 咖啡馆靠窗 boyfriend pov · cafe window seat pov 日常 咖啡馆"><img src="assets/covers/boyfriend-pov-cafe-window.svg" alt=""><h3>男友视角 · 咖啡馆靠窗</h3><p class="meta">Muse Video · 9:16 · 10s · draft</p><pre>9:16 竖屏，第一人称男友视角。年轻女生坐在咖啡馆靠窗位置，午后阳光透过玻璃洒在她脸上。她抬头看向镜头，笑着把一杯拿铁推过来，说：『你尝尝，这个拉花是不是很可爱？』镜头带轻微手持呼吸感，她撩了一下头发，窗外有行人自然走过。真实手机拍摄质感，自然光，皮肤纹理真实，不要磨皮。</pre><button onclick="navigator.clipboard.writeText(this.previousElementSibling.innerText);this.textContent='已复制 ✓'">复制提示词</button></article><article class="card" data-cat="selfie-vlog" data-text="自拍 vlog · 清晨街头 selfie vlog · morning street walk vlog 街头 手持"><img src="assets/covers/selfie-vlog-street-morning.svg" alt=""><h3>自拍 Vlog · 清晨街头</h3><p class="meta">Muse Video · 9:16 · 10s · draft</p><pre>9:16 竖屏，前置摄像头自拍视角。女生边走边对镜头说话，清晨街道，店铺刚开门，她手里拿着豆浆，边走边介绍今天的安排，偶尔看路、避让行人。画面有真实走路晃动和轻微曝光变化，环境音包含脚步声和远处车流。真实 Vlog 质感，不要电影感调色。</pre><button onclick="navigator.clipboard.writeText(this.previousElementSibling.innerText);this.textContent='已复制 ✓'">复制提示词</button></article><article class="card" data-cat="fashion-close-up" data-text="时尚特写 · 夜晚街头 fashion close-up · night street 时尚 夜景 特写"><img src="assets/covers/fashion-closeup-night-street.svg" alt=""><h3>时尚特写 · 夜晚街头</h3><p class="meta">Muse Video · 9:16 · 8s · draft</p><pre>9:16 竖屏，时尚写真特写。严格保持参考图人物面孔和发型不变。夜晚城市街道，霓虹和路灯形成冷暖对比光，她缓慢转头看向镜头，风吹起几缕头发，镜头缓慢推进到面部特写，背景车流虚化成光斑。编辑级时尚摄影质感，真实皮肤纹理。</pre><button onclick="navigator.clipboard.writeText(this.previousElementSibling.innerText);this.textContent='已复制 ✓'">复制提示词</button></article></div>
+<script>
+function f(){const q=document.getElementById('q').value.toLowerCase(),c=document.getElementById('c').value;
+document.querySelectorAll('.card').forEach(el=>{
+el.style.display=(!c||el.dataset.cat===c)&&el.dataset.text.includes(q)?'':'none'})}
+</script>
+</body></html>

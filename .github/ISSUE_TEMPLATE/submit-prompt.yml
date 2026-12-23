@@ -1,0 +1,23 @@
+name: 提交提示词 / Submit a prompt
+description: 分享一条你跑通的真人视频提示词
+body:
+  - type: input
+    id: title
+    attributes: {label: 标题}
+    validations: {required: true}
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类
+      options: [boyfriend-pov, selfie-vlog, fashion-close-up, retro, transition, cinematic, dance, documentary, other]
+  - type: textarea
+    id: prompt
+    attributes: {label: 提示词全文}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: 原帖链接（原创填 original）}
+    validations: {required: true}
+  - type: input
+    id: result
+    attributes: {label: 生成结果链接}

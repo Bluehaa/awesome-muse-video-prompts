@@ -1,0 +1,11 @@
+name: 下架请求 / Takedown
+description: 原作者要求移除条目
+body:
+  - type: input
+    id: entry
+    attributes: {label: 条目 id 或标题}
+    validations: {required: true}
+  - type: textarea
+    id: proof
+    attributes: {label: 说明（原帖链接等）}
+    validations: {required: true}
