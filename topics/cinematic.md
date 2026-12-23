@@ -2,9 +2,9 @@
 
 ### 电影感 · 雨夜公交站
 
-![电影感 · 雨夜公交站](../assets/covers/cinematic-rainy-bus-stop.svg)
+![电影感 · 雨夜公交站](../assets/covers/cinematic-rainy-bus-stop.jpg)
 
-`Muse Video` · `16:9` · 10s · 原创 · 状态: draft
+`Muse Video` · `16:9` · 10s · 原创 · 状态: verified
 
 **中文提示词**
 

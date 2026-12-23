@@ -112,12 +112,12 @@
         "author": "",
         "url": ""
       },
-      "cover": "assets/covers/boyfriend-pov-night-market.svg",
+      "cover": "assets/covers/boyfriend-pov-night-market.jpg",
       "verified": {
-        "status": "draft",
-        "date": "",
+        "status": "verified",
+        "date": "2026-12-23",
         "result_url": "",
-        "notes": "原创示例，待实测复现后标记 verified。"
+        "notes": "已用 Muse Video 实测生成 10 秒成片，抽帧核验画面与提示词一致；封面为成片抽帧。"
       }
     },
     {
@@ -202,12 +202,12 @@
         "author": "",
         "url": ""
       },
-      "cover": "assets/covers/selfie-vlog-subway-commute.svg",
+      "cover": "assets/covers/selfie-vlog-subway-commute.jpg",
       "verified": {
-        "status": "draft",
-        "date": "",
+        "status": "verified",
+        "date": "2026-12-23",
         "result_url": "",
-        "notes": "原创示例，待实测复现后标记 verified。"
+        "notes": "已用 Muse Video 实测生成 10 秒成片，抽帧核验画面与提示词一致；封面为成片抽帧。"
       }
     },
     {
@@ -502,12 +502,12 @@
         "author": "",
         "url": ""
       },
-      "cover": "assets/covers/cinematic-rainy-bus-stop.svg",
+      "cover": "assets/covers/cinematic-rainy-bus-stop.jpg",
       "verified": {
-        "status": "draft",
-        "date": "",
+        "status": "verified",
+        "date": "2026-12-23",
         "result_url": "",
-        "notes": "原创示例，待实测复现后标记 verified。"
+        "notes": "已用 Muse Video 实测生成 10 秒成片，抽帧核验画面与提示词一致；封面为成片抽帧。"
       }
     },
     {

@@ -24,9 +24,9 @@ Vertical 9:16, first-person boyfriend POV. A young woman sits by a cafe window i
 
 ### 男友视角 · 夜市投喂
 
-![男友视角 · 夜市投喂](../assets/covers/boyfriend-pov-night-market.svg)
+![男友视角 · 夜市投喂](../assets/covers/boyfriend-pov-night-market.jpg)
 
-`Muse Video` · `9:16` · 10s · 原创 · 状态: draft
+`Muse Video` · `9:16` · 10s · 原创 · 状态: verified
 
 **中文提示词**
 

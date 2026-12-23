@@ -24,9 +24,9 @@ Vertical 9:16, front-camera selfie vlog. A young woman walks down a morning stre
 
 ### 自拍 Vlog · 地铁通勤
 
-![自拍 Vlog · 地铁通勤](../assets/covers/selfie-vlog-subway-commute.svg)
+![自拍 Vlog · 地铁通勤](../assets/covers/selfie-vlog-subway-commute.jpg)
 
-`Muse Video` · `9:16` · 10s · 原创 · 状态: draft
+`Muse Video` · `9:16` · 10s · 原创 · 状态: verified
 
 **中文提示词**
 

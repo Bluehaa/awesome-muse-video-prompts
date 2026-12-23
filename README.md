@@ -86,9 +86,9 @@ Vertical 9:16 fashion close-up. Keep the reference person's face and hairstyle e
 
 ### 男友视角 · 夜市投喂
 
-![男友视角 · 夜市投喂](assets/covers/boyfriend-pov-night-market.svg)
+![男友视角 · 夜市投喂](assets/covers/boyfriend-pov-night-market.jpg)
 
-`Muse Video` · `9:16` · 10s · 原创 · 状态: draft
+`Muse Video` · `9:16` · 10s · 原创 · 状态: verified
 
 **中文提示词**
 
@@ -152,9 +152,9 @@ Vertical 9:16, first-person boyfriend POV in a home kitchen. Wearing an apron, s
 
 ### 自拍 Vlog · 地铁通勤
 
-![自拍 Vlog · 地铁通勤](assets/covers/selfie-vlog-subway-commute.svg)
+![自拍 Vlog · 地铁通勤](assets/covers/selfie-vlog-subway-commute.jpg)
 
-`Muse Video` · `9:16` · 10s · 原创 · 状态: draft
+`Muse Video` · `9:16` · 10s · 原创 · 状态: verified
 
 **中文提示词**
 
@@ -372,9 +372,9 @@ Vertical 9:16, locked-off camera. She stands by a rooftop railing and waves in d
 
 ### 电影感 · 雨夜公交站
 
-![电影感 · 雨夜公交站](assets/covers/cinematic-rainy-bus-stop.svg)
+![电影感 · 雨夜公交站](assets/covers/cinematic-rainy-bus-stop.jpg)
 
-`Muse Video` · `16:9` · 10s · 原创 · 状态: draft
+`Muse Video` · `16:9` · 10s · 原创 · 状态: verified
 
 **中文提示词**
 
